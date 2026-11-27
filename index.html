@@ -325,6 +325,14 @@
   <script>
     const apps = [
       {
+        name: "Mischief Sort",
+        href: "mischief-sort/",
+        icon: "icons/mischief-sort.webp",
+        description: "50 playful animal adventures with Milo, Bingo and Luna. Enjoy sorting, hide-and-seek and more in English or Arabic, with offline gameplay.",
+        tags: ["Games", "Kids", "English / العربية"],
+        action: "Game details & privacy"
+      },
+      {
         name: "Kids Games",
         href: "https://play.google.com/store/apps/details?id=dana.farah.arabicmemorygame",
         icon: "icons/kids-games.webp",
@@ -390,7 +398,7 @@
           ${app.tags.map((tag) => `<span class="tag">${tag}</span>`).join("")}
         </div>
         <span class="open-app">
-          Open on Play Store
+          ${app.action || "Open on Play Store"}
           <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
             <path d="M5 12h14"></path>
             <path d="m13 6 6 6-6 6"></path>
