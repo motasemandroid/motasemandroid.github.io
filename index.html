@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Motasem Apps</title>
-  <meta name="description" content="A simple home for Motasem's GitHub Pages applications.">
+  <title>Motasem Apps — التطبيقات</title>
+  <meta name="description" content="تطبيقات وألعاب Motasem Apps في مكان واحد.">
   <style>
     :root {
       color-scheme: light;
@@ -292,6 +292,7 @@
         font-size: clamp(2.2rem, 14vw, 3.8rem);
       }
     }
+    .open-app svg { transform: scaleX(-1); }
   </style>
 </head>
 <body>
@@ -300,21 +301,22 @@
       <div class="brand" aria-label="Motasem Apps">
         <span class="brand-mark">MA</span>
         <span>Motasem Apps</span>
+        <a href="index-en.html" lang="en" dir="ltr">English</a>
       </div>
     </header>
 
     <section class="hero" aria-labelledby="page-title">
       <div>
-        <h1 id="page-title">All apps in one place.</h1>
+        <h1 id="page-title">كل التطبيقات في مكان واحد.</h1>
       </div>
       <div class="visual" aria-hidden="true">
-        <div class="visual-label">Play, greet, and share.</div>
+        <div class="visual-label">العب، وهنّئ، وشارك.</div>
       </div>
     </section>
 
     <section aria-labelledby="apps-title">
       <div class="section-head">
-        <h2 id="apps-title">Applications</h2>
+        <h2 id="apps-title">التطبيقات</h2>
         <span class="count" id="app-count"></span>
       </div>
       <div class="apps-grid" id="apps"></div>
@@ -328,16 +330,16 @@
         name: "Mischief Sort",
         href: "mischief-sort/",
         icon: "icons/mischief-sort.webp",
-        description: "50 playful animal adventures with Milo, Bingo and Luna. Enjoy sorting, hide-and-seek and more in English or Arabic, with offline gameplay.",
-        tags: ["Games", "Kids", "English / العربية"],
-        action: "Game details & privacy"
+        description: "٥٠ مستوى من المغامرات المرحة مع ميلو وبينغو ولونا. استمتع بترتيب الحيوانات والغميضة والمزيد بالعربية أو الإنجليزية، مع أنشطة تعمل دون اتصال بالإنترنت.",
+        tags: ["ألعاب", "أطفال", "العربية والإنجليزية"],
+        action: "عن اللعبة والخصوصية"
       },
       {
-        name: "Kids Games",
+        name: "ألعاب الأطفال",
         href: "https://play.google.com/store/apps/details?id=dana.farah.arabicmemorygame",
         icon: "icons/kids-games.webp",
-        description: "A friendly collection of small games designed for children to play and explore.",
-        tags: ["Games", "Kids", "Play"]
+        description: "مجموعة مرحة من الألعاب الصغيرة للأطفال للعب والاستكشاف.",
+        tags: ["ألعاب", "أطفال", "مرح"]
       },
       {
         name: "أجمل التهاني والرسائل الإسلامية لكل مناسبة",
@@ -350,28 +352,28 @@
 🕌 تهاني المولد النبوي الشريف
 
 اختر الرسالة التي تعجبك وشاركها بسهولة مع من تحب.`,
-        tags: ["Greetings", "Eid", "Share"]
+        tags: ["تهاني", "أعياد", "مشاركة"]
       },
       {
-        name: "Cards Games",
+        name: "ألعاب الورق",
         href: "https://play.google.com/store/apps/details?id=dana.farah.cardgame",
         icon: "icons/cards-games.webp",
-        description: "Open the cards games app on Google Play.",
-        tags: ["Cards", "Games", "Fun"]
+        description: "استمتع بألعاب الورق. افتح التطبيق على Google Play.",
+        tags: ["ورق", "ألعاب", "مرح"]
       },
       {
-        name: "Pipes Game",
+        name: "لعبة الأنابيب",
         href: "https://play.google.com/store/apps/details?id=dana.farah.pipesgame",
         icon: "icons/pipes-game.webp",
-        description: "Connect the pipes and solve each puzzle on Google Play.",
-        tags: ["Puzzles", "Pipes", "Games"]
+        description: "صِل الأنابيب وحل الألغاز. افتح اللعبة على Google Play.",
+        tags: ["ألغاز", "أنابيب", "ألعاب"]
       },
       {
-        name: "Password Manager",
+        name: "مدير كلمات المرور",
         href: "https://play.google.com/store/apps/details?id=dana.farah.passman",
         icon: "icons/password-manager.webp",
-        description: "Keep passwords organized and securely available when you need them.",
-        tags: ["Security", "Passwords", "Utility"]
+        description: "نظّم كلمات المرور واحتفظ بها بأمان لتجدها عند الحاجة.",
+        tags: ["أمان", "كلمات المرور", "أدوات"]
       },
       {
         name: "إدارة المصاريف",
@@ -385,20 +387,20 @@
     const appsContainer = document.querySelector("#apps");
     const appCount = document.querySelector("#app-count");
 
-    appCount.textContent = `${apps.length} apps`;
+    appCount.textContent = `${apps.length} تطبيقات`;
 
     appsContainer.innerHTML = apps.map((app) => `
       <a class="app-card" href="${app.href}" target="_blank" rel="noopener noreferrer">
-        <img class="app-art" src="${app.icon}" alt="${app.name} app icon" width="78" height="78" loading="lazy" decoding="async">
+        <img class="app-art" src="${app.icon}" alt="أيقونة ${app.name}" width="78" height="78" loading="lazy" decoding="async">
         <div>
           <h3>${app.name}</h3>
           <p dir="auto">${app.description}</p>
         </div>
-        <div class="tags" aria-label="${app.name} categories">
+        <div class="tags" aria-label="تصنيفات ${app.name}">
           ${app.tags.map((tag) => `<span class="tag">${tag}</span>`).join("")}
         </div>
         <span class="open-app">
-          ${app.action || "Open on Play Store"}
+          ${app.action || "افتح على Google Play"}
           <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
             <path d="M5 12h14"></path>
             <path d="m13 6 6 6-6 6"></path>
