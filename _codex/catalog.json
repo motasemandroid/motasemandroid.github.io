@@ -1,0 +1,167 @@
+[
+  {
+    "group": "games",
+    "en": {
+      "category": "Action & Arcade",
+      "name": "Sky Runner: Beyond Orbit",
+      "description": "Guide a spacecraft through space tracks, meteors and hazards.",
+      "page": "games/sky-runner-en.html"
+    },
+    "art": "images/games/sky-runner/feature-graphic-1024x500.webp",
+    "ar": {
+      "category": "أكشن وأركيد",
+      "name": "Sky Runner: Beyond Orbit",
+      "description": "وجّه مركبة فضائية عبر مسارات الفضاء والنيازك والعوائق.",
+      "page": "games/sky-runner-ar.html"
+    }
+  },
+  {
+    "group": "games",
+    "en": {
+      "category": "Adventure & Platformer",
+      "name": "Spellborn",
+      "description": "Explore magical worlds, face enemies and uncover secrets.",
+      "page": "games/spellborn-en.html"
+    },
+    "art": "images/games/spellborn/feature-graphic-1024x500.webp",
+    "ar": {
+      "category": "مغامرات ومنصات",
+      "name": "Spellborn",
+      "description": "استكشف عوالم سحرية وواجه الأعداء واكتشف الأسرار.",
+      "page": "games/spellborn-ar.html"
+    }
+  },
+  {
+    "group": "games",
+    "en": {
+      "category": "Puzzle & Casual",
+      "name": "Mischief Sort",
+      "description": "Join Milo, Bingo and Luna in playful activities and colorful places.",
+      "page": "mischief-sort/en.html"
+    },
+    "art": "images/games/mischief-sort/feature-graphic-1024x500.webp",
+    "ar": {
+      "category": "ألغاز وألعاب خفيفة",
+      "name": "Mischief Sort",
+      "description": "انضم إلى ميلو وبينغو ولونا في أنشطة مرحة وأماكن ملوّنة.",
+      "page": "mischief-sort/"
+    }
+  },
+  {
+    "group": "games",
+    "en": {
+      "category": "Memory & Learning",
+      "name": "Memory Games for Kids",
+      "description": "Memory games, puzzles, shapes, numbers, letters and animals.",
+      "page": "games/memory-games-en.html"
+    },
+    "art": "images/games/memory-games-kids/feature-graphic-1024x500.webp",
+    "ar": {
+      "category": "ذاكرة وتعلّم",
+      "name": "ألعاب الذاكرة للأطفال",
+      "description": "ألعاب ذاكرة وألغاز وأشكال وأرقام وحروف وحيوانات ملوّنة.",
+      "page": "games/memory-games-ar.html"
+    }
+  },
+  {
+    "group": "apps",
+    "en": {
+      "category": "Greetings & Messaging",
+      "name": "Islamic Greetings & Messages",
+      "description": "Greetings and messages for occasions.",
+      "policy": "greetings-policy.html"
+    },
+    "icon": "icons/adha-greetings.webp",
+    "store": "https://play.google.com/store/apps/details?id=dana.farah.greetingmessages",
+    "ar": {
+      "category": "تهاني ورسائل",
+      "name": "Islamic Greetings & Messages",
+      "description": "تهاني ورسائل للمناسبات.",
+      "policy": "greetings-policy-ar.html"
+    }
+  },
+  {
+    "group": "games",
+    "en": {
+      "category": "Card Games",
+      "name": "Cards Games",
+      "description": "Card games.",
+      "policy": "cards-privacy-policy.html"
+    },
+    "icon": "icons/cards-games.webp",
+    "store": "https://play.google.com/store/apps/details?id=dana.farah.cardgame",
+    "ar": {
+      "category": "ألعاب الورق",
+      "name": "Cards Games",
+      "description": "ألعاب الورق.",
+      "policy": "cards-privacy-policy-ar.html"
+    }
+  },
+  {
+    "group": "games",
+    "en": {
+      "category": "Puzzle & Casual",
+      "name": "Pipes Game",
+      "description": "Pipe connection puzzles.",
+      "policy": "privacy-policy.html"
+    },
+    "icon": "icons/pipes-game.webp",
+    "store": "https://play.google.com/store/apps/details?id=dana.farah.pipesgame",
+    "ar": {
+      "category": "ألغاز وألعاب خفيفة",
+      "name": "Pipes Game",
+      "description": "ألغاز توصيل الأنابيب.",
+      "policy": "privacy-policy-ar.html"
+    }
+  },
+  {
+    "group": "apps",
+    "en": {
+      "category": "Password Management",
+      "name": "Password Safe",
+      "description": "Password organization utility.",
+      "policy": "Password-Manager-Privacy-Policy.html"
+    },
+    "icon": "icons/password-manager.webp",
+    "store": "https://play.google.com/store/apps/details?id=dana.farah.passman",
+    "ar": {
+      "category": "إدارة كلمات المرور",
+      "name": "Password Safe",
+      "description": "أداة لتنظيم كلمات المرور.",
+      "policy": "Password-Manager-Privacy-Policy-ar.html"
+    }
+  },
+  {
+    "group": "apps",
+    "en": {
+      "category": "Personal Finance",
+      "name": "Expense Control",
+      "description": "Expense tracking and shopping lists.",
+      "policy": "xpnsctrl-priacy-en.html"
+    },
+    "icon": "icons/expense-control.webp",
+    "store": "https://play.google.com/store/apps/details?id=farah.dana.expnsctrl",
+    "ar": {
+      "category": "إدارة المال الشخصي",
+      "name": "Expense Control",
+      "description": "تتبّع المصاريف وقوائم التسوق.",
+      "policy": "xpnsctrl-priacy.html"
+    }
+  },
+  {
+    "group": "coming-soon",
+    "en": {
+      "category": "Action & Arcade",
+      "name": "Sky Runner: Beyond Orbit — World 4 (Levels 31–40)",
+      "description": "An upcoming expansion brings ten new levels with higher speeds, challenging environments and new obstacles.",
+      "page": "games/sky-runner-en.html"
+    },
+    "expansion": true,
+    "ar": {
+      "category": "أكشن وأركيد",
+      "name": "Sky Runner: Beyond Orbit — العالم الرابع (المستويات 31–40)",
+      "description": "توسعة قادمة تضم عشرة مستويات جديدة بسرعات أعلى وبيئات مليئة بالتحديات وعوائق جديدة.",
+      "page": "games/sky-runner-ar.html"
+    }
+  }
+]
