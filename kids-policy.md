@@ -1,3 +1,12 @@
+---
+layout: privacy-policy
+title: Memory Games for Kids — Privacy Policy
+lang: en
+permalink: /kids-policy.md
+game_name: Memory Games for Kids
+game_icon: /icons/kids-games.webp
+back_url: /games/memory-games-en.html
+---
 # Privacy Policy for Kids Games
 
 Effective date: June 2, 2026

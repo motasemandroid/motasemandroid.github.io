@@ -34,7 +34,7 @@ def card(product, lang):
 
 
 for lang, filename, headings in [('en','index-en.html',['Our Games','Applications','Coming Soon']),
-                                 ('ar','index.html',['ألعابنا','التطبيقات','قريبًا'])]:
+                                 ('ar','index-ar.html',['ألعابنا','التطبيقات','قريبًا'])]:
     sections = []
     for group, heading in zip(['games','apps','coming-soon'], headings):
         cards = [card(p, lang) for p in products if p['group'] == group]
@@ -49,3 +49,5 @@ for lang, filename, headings in [('en','index-en.html',['Our Games','Application
     start = html.index('<!-- catalog:start -->')
     end = html.index('<!-- catalog:end -->')
     path.write_text(html[:start] + '<!-- catalog:start -->\n' + '\n'.join(sections) + '\n' + html[end:], encoding='utf8')
+
+(root / 'index.html').write_bytes((root / 'index-en.html').read_bytes())
